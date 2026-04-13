@@ -23,7 +23,7 @@
         <sys_update_name>sys_ux_addon_event_mapping_3776b36c1121a2107f44ac2611958a40</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2025-05-13 17:40:39</sys_updated_on>
-        <target_event display_value="Pet Breed Please AK">4ac9276c11ed62107f44ac2611958a6c</target_event>
+        <target_event display_value="Pet Breed Please">4ac9276c11ed62107f44ac2611958a6c</target_event>
         <target_payload_mapping>{
     "container": {
         "fields": {

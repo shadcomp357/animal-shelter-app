@@ -4,6 +4,7 @@
         <app_config display_value="Animal Shelter">e48579a4c319e61026f69bf905013164</app_config>
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
+        <disable_interoperable>false</disable_interoperable>
         <event_mappings/>
         <macroponent display_value="Default">39377568c319e61026f69bf90501317b</macroponent>
         <macroponent_config>{

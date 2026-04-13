@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_analytics_bucket">
+    <sys_analytics_bucket action="INSERT_OR_UPDATE">
+        <analytics_channel display_value="NextExperience">c8ae7e45732130107d804c9885f6a7a5</analytics_channel>
+        <application_name>Animal Shelter Answer Key</application_name>
+        <bucket_document_id>ac8579a4c319e61026f69bf905013167</bucket_document_id>
+        <bucket_metadata/>
+        <bucket_metadata_customer_override/>
+        <bucket_table_name>sys_ux_page_registry</bucket_table_name>
+        <bucket_type/>
+        <enable_unauthenticated_user_tracking>false</enable_unauthenticated_user_tracking>
+        <enabled>true</enabled>
+        <internal_name_for_index>x_snc_animal_she_0.sys_ux_page_registry.ac8579a4c319e61026f69bf905013167</internal_name_for_index>
+        <sys_class_name>sys_analytics_bucket</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-30 13:46:07</sys_created_on>
+        <sys_id>1bb7c008934c0310bf88f9fbdd03d6e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Animal Shelter Answer Key</sys_name>
+        <sys_package display_value="Animal Shelter Experience" source="x_snc_animal_she_0">ae0250c4c35166103428940ed401314a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Animal Shelter Experience">ae0250c4c35166103428940ed401314a</sys_scope>
+        <sys_update_name>sys_analytics_bucket_1bb7c008934c0310bf88f9fbdd03d6e5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-30 13:46:07</sys_updated_on>
+    </sys_analytics_bucket>
+</record_update>

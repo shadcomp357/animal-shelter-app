@@ -4,6 +4,7 @@
         <app_config/>
         <description/>
         <disable_auto_reflow>true</disable_auto_reflow>
+        <disable_interoperable>false</disable_interoperable>
         <event_mappings/>
         <macroponent display_value="Default">1e5bdfe811ad62107f44ac2611958aa4</macroponent>
         <macroponent_config>{

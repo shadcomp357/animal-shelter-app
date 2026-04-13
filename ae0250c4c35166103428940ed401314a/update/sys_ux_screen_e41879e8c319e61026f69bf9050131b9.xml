@@ -4,6 +4,7 @@
         <app_config display_value="Animal Shelter">e48579a4c319e61026f69bf905013164</app_config>
         <description/>
         <disable_auto_reflow>true</disable_auto_reflow>
+        <disable_interoperable>false</disable_interoperable>
         <event_mappings>[
     {
         "eventMappingId": "ccsyZTfeeXDaaNseeddMwJnafjNTzh",

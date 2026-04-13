@@ -5,6 +5,7 @@
         <extension_point display_value="Pet Visit Appts AK">eeda1ba811ad62107f44ac2611958ab3</extension_point>
         <fields/>
         <icon>bot-fill</icon>
+        <interoperable>false</interoperable>
         <name>Pet Events</name>
         <optional_parameters/>
         <order>0</order>

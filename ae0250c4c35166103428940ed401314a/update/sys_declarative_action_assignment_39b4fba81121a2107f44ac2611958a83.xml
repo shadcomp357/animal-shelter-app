@@ -6,6 +6,8 @@
         <action_payload/>
         <action_type>field</action_type>
         <active>false</active>
+        <animate_icon>false</animate_icon>
+        <button_position/>
         <button_type>primary</button_type>
         <client_action display_value="Pet Breed Please Action AK">94653be81121a2107f44ac2611958ab6</client_action>
         <client_conditions/>

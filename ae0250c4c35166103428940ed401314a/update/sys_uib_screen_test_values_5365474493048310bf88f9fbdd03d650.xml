@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent display_value="Default">07018b0893c08310bf88f9fbdd03d6c9</macroponent>
+        <macroponent_config>{
+    "0": "u",
+    "1": "n",
+    "2": "d",
+    "3": "e",
+    "4": "f",
+    "5": "i",
+    "6": "n",
+    "7": "e",
+    "8": "d",
+    "dataTestValues": {
+        "pet-visit-appts": {
+            "inputTable": {
+                "type": "JSON_LITERAL",
+                "value": "x_snc_animal_she_0_appointment"
+            },
+            "inputSysId": {
+                "type": "JSON_LITERAL",
+                "value": "36882000c31566103428940ed4013128"
+            },
+            "inputQuery": "",
+            "view": "default view",
+            "forcedViewName": "",
+            "detailsContext": {},
+            "activityLogs": null,
+            "inputExtraParams": "",
+            "screen": null,
+            "fields": null,
+            "userPrefs": null,
+            "delayRecommendationFetching": false,
+            "selectedTabIndex": 0,
+            "inputActionLayoutId": "",
+            "shouldDisplayFormErrorsAsPageAlerts": false,
+            "shouldSuppressGlobalEvents": false,
+            "requireExplicitEventMapping": false,
+            "isMappedToAppShell": false,
+            "overrideAppContextConfigIds": false,
+            "actionConfigId": "",
+            "headerConfigId": "",
+            "highlightedValueConfigId": "",
+            "ribbonConfigId": "",
+            "viewRuleConfigId": "",
+            "isLfpEnabled": false,
+            "skipRelatedListEval": false,
+            "sysparmView": null
+        }
+    }
+}</macroponent_config>
+        <screen/>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-31 03:34:52</sys_created_on>
+        <sys_id>5365474493048310bf88f9fbdd03d650</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Animal Shelter Experience" source="x_snc_animal_she_0">ae0250c4c35166103428940ed401314a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Animal Shelter Experience">ae0250c4c35166103428940ed401314a</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_5365474493048310bf88f9fbdd03d650</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-31 04:31:08</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

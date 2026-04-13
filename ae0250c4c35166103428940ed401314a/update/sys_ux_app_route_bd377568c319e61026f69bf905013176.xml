@@ -5,6 +5,7 @@
         <extension_point/>
         <fields/>
         <icon/>
+        <interoperable>false</interoperable>
         <name>Animal List</name>
         <optional_parameters>listId</optional_parameters>
         <order>0</order>
